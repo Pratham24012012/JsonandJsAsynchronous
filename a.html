@@ -1,0 +1,18 @@
+<html>
+    <body>
+        <script>
+            var stu={
+                name:'Tenzin',
+                age:13,
+                grade:8 
+            };
+
+            document.write(stu.name+"<br>");
+            var s=JSON.stringify(stu);//object to JSON text
+            document.write(stu.name + "<br>");
+            var ob = JSON.parse(s);//object to JSON text
+            document.write(ob.name + "<br>");
+
+        </script>
+    </body>
+</html>
